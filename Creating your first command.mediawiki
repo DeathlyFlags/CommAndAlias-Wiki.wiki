@@ -1,0 +1,68 @@
+First of all you have to run the command to create an alias, for example:
+_/ca create test_
+
+If it works well you will see a new file inside _/plugins/CommAndAlias/aliases_ named _test.yml_
+You'll have to open it with your preferred text editor, in my case I'll use Notepad++
+
+Description - That's what you'll se in _/ca list_
+Executable_As_Console - You'll have to use it to send the alias as it was run in the server console. Could be cool to create an alias as _/rankplayer <player> <rank>_ which will execute as a console the command _/pex user <player> group set <rank>_
+
+Usage_Check - Here is where you can configure the command to act as if it has params. Example:
+
+  Enabled: true
+  Min_Params: 2
+  Max_Params: 2
+  Message: '&cInvalid usage!\n&6/rankplayer <player> <rank>'`
+
+Actions - In this section you can configure all the actions which the command will execute
+  Example:
+   Type: COMMAND
+   Priority: 0
+   Translate_Color_Codes: false
+   Enabled_Params: player@0, rank@1
+   Command: "pex user <player> group set <rank>"
+   Executor: CONSOLE
+   Grant_Permission: false
+  Example2:
+   Type: COMMAND
+   Priority: 0
+   Translate_Color_Codes: false
+   Enabled_Params: player@0, rank@1
+   Command: "give <player> DIAMOND_BLOCK 1"
+   Executor: CONSOLE
+   Grant_Permission: false
+  Example3:
+   Type: MESSAGE
+   Priority: 0
+   Translate_Color_Codes: false
+   Text: "&cYou've ranked the player and gave him a diamond block!"
+   Broadcast: false`
+
+Execution_Order - In which order you want to execute the actions
+  Execution_Order: Example, Example2, Example3`
+
+Permissions - The name speak for himself, you can configure if the command need a permission node or not:
+  Enabled: true
+  Node: CommAndAlias.use.example
+  Message: "&cYou don't have permission for this alias!"`
+
+Delay - Let the player wait to execute the command once it has been called:
+  Enabled: true
+  Cancel_On_Move: true
+  Duration: 10
+  Message: '&6You\'ll rank the user in &e<remaining_time>&6 seconds.'
+  Cancel_Message: '&4You can\'t move while you rank a user!'`
+
+Cooldown - The player must wait a cooldown to execute the alias again
+  Enabled: true
+  Duration: 180
+  Message: '&cYou have to wait <remaining_time> until you can rank a player again!'`
+
+Cost - Charge the user to use the command, you'll need Vault to use it:
+  Enabled: true
+  Amount: 40.0
+  Message: "&cYou don't have enough money to rank a player! &8(&6<cost_amount>&8)"`
+
+Logging - Add the command execution to your server log (_Player issued the command: example_ will be added no matter what)
+ Enabled: true
+ Message: '<alias> was executed by <player_name>'`
