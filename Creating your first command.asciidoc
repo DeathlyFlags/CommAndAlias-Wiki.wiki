@@ -3,10 +3,12 @@ _/ca create test_
 
 If it works well you will see a new file inside _/plugins/CommAndAlias/aliases_ named _test.yml_
 You'll have to open it with your preferred text editor, in my case I'll use Notepad++
+The alias which we'll make in this example will be the next one:
+_/rankplayer <player> <rank>_ which will execute as a console the command _/pex user <player> group set <rank>_
 
 Description - That's what you'll se in _/ca list_
 
-Executable_As_Console - You'll have to use it to send the alias as it was run in the server console. Could be cool to create an alias as _/rankplayer <player> <rank>_ which will execute as a console the command _/pex user <player> group set <rank>_
+Executable_As_Console - Let the alias be executed in the server console or not. 
 
 Usage_Check - Here is where you can configure the command to act as if it has params. Example:
 
