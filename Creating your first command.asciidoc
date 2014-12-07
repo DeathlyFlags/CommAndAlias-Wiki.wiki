@@ -12,9 +12,10 @@ Usage_Check - Here is where you can configure the command to act as if it has pa
   Enabled: true
   Min_Params: 2
   Max_Params: 2
-  Message: '&cInvalid usage!\n&6/rankplayer <player> <rank>'`
+  Message: '&cInvalid usage!\n&6/rankplayer <player> <rank>'
 
 Actions - In this section you can configure all the actions which the command will execute
+
   Example:
    Type: COMMAND
    Priority: 0
@@ -36,33 +37,39 @@ Actions - In this section you can configure all the actions which the command wi
    Priority: 0
    Translate_Color_Codes: false
    Text: "&cYou've ranked the player and gave him a diamond block!"
-   Broadcast: false`
+   Broadcast: false
 
 Execution_Order - In which order you want to execute the actions
-  Execution_Order: Example, Example2, Example3`
+
+  Execution_Order: Example, Example2, Example3
 
 Permissions - The name speak for himself, you can configure if the command need a permission node or not:
+
   Enabled: true
   Node: CommAndAlias.use.example
-  Message: "&cYou don't have permission for this alias!"`
+  Message: "&cYou don't have permission for this alias!"
 
 Delay - Let the player wait to execute the command once it has been called:
+
   Enabled: true
   Cancel_On_Move: true
   Duration: 10
   Message: '&6You\'ll rank the user in &e<remaining_time>&6 seconds.'
-  Cancel_Message: '&4You can\'t move while you rank a user!'`
+  Cancel_Message: '&4You can\'t move while you rank a user!'
 
 Cooldown - The player must wait a cooldown to execute the alias again
+
   Enabled: true
   Duration: 180
-  Message: '&cYou have to wait <remaining_time> until you can rank a player again!'`
+  Message: '&cYou have to wait <remaining_time> until you can rank a player again!'
 
 Cost - Charge the user to use the command, you'll need Vault to use it:
+
   Enabled: true
   Amount: 40.0
-  Message: "&cYou don't have enough money to rank a player! &8(&6<cost_amount>&8)"`
+  Message: "&cYou don't have enough money to rank a player! &8(&6<cost_amount>&8)"
 
 Logging - Add the command execution to your server log (_Player issued the command: example_ will be added no matter what)
+
  Enabled: true
- Message: '<alias> was executed by <player_name>'`
+ Message: '<alias> was executed by <player_name>'
