@@ -26,6 +26,7 @@ Actions - In this section you can configure all the actions which the command wi
    Enabled_Params: player@0, rank@1
    Command: "pex user <player> group set <rank>"
    Executor: CONSOLE
+   // Other options: SENDER
    Grant_Permission: false
   Example2:
    Type: COMMAND
